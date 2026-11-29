@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-dsh",
+  "name": "DeepSeek Harness",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Chat with and edit your vault using your own DeepSeek Harness (dsh) agent over ACP.",
+  "author": "Adchanger",
+  "isDesktopOnly": true
+}

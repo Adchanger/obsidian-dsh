@@ -1,0 +1,13 @@
+node_modules/
+main.js
+main.js.map
+harness-bridge.mjs
+harness-bridge.mjs.map
+*.log
+.DS_Store
+coverage/
+# Plugin runtime state (session ids, local paths) — never commit.
+data.json
+data.json.bak
+*.zip
+release/
